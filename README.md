@@ -31,3 +31,7 @@ The academic reproduction verified Python analysis against a local copy. Public 
 ![Architecture and verification diagram](docs/architecture.png)
 
 [Read the implementation and verification notes](docs/technical-notes.md).
+
+## Academic report excerpts
+
+Read the [selected original report pages](docs/academic-report-excerpts.pdf) for the Excel, CSV, Python and Power BI workflow and related business recommendations. The public notebook uses the separate fictional dataset.
