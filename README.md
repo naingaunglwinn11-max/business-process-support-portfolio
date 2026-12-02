@@ -25,3 +25,9 @@ The academic reproduction verified Python analysis against a local copy. Public 
 - Account for seasonality and incomplete months when using sales trends for ordering.
 - Compare payment mix with fees and refunds before making channel decisions.
 - Reconcile branch, payment and product summaries to the same total before reporting.
+
+## Technical walkthrough
+
+![Architecture and verification diagram](docs/architecture.png)
+
+[Read the implementation and verification notes](docs/technical-notes.md).
